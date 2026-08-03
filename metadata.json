@@ -1,0 +1,6 @@
+{
+  "name": "AuditPro Enterprise",
+  "description": "Enterprise Loan Intelligence, Bank Statement Audit & Financial Assessment Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
